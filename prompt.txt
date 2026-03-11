@@ -1,0 +1,278 @@
+LUCAS LANDSCAPING TREES 
+SERVICE LLC
+AI Website Builder — Master Prompt Document
+Built for Google Antigravity AI Coding Platform
+  HOW TO USE THIS DOCUMENT  ━━ ━━
+This document is a structured, copy-paste-ready prompt for your AI coding platform.
+Each section below is a self-contained prompt block. Feed them to the AI in order:
+  1. Paste Section 1 (Foundation Brief) FIRST — this sets the entire context.
+  2. Then paste each subsequent section one at a time and let the AI build.
+  3. Use the Refinement Prompts at the end to polish any section.
+    The more context you give the AI, the higher quality and more unique the output.★
+SECTION 1 — FOUNDATION BRIEF
+Copy and paste this block as your very first message to the AI.
+You are building a complete, production-ready, high-end website for:
+  Business Name:   Lucas Landscaping Trees Service LLC
+  Industry:        Residential & Commercial Landscaping / Tree Services
+  Location:        [Insert City, State — e.g., Miami, FL]
+  Business Type:   LLC — professional, licensed, insured service company
+  Target Clients:  Upscale homeowners, property managers, HOAs,
+                   commercial real estate developers
+  Brand Promise:   'Where precision meets nature — crafted for those
+                    who demand excellence in every leaf and blade.'
+The website must be ELITE, BOLD, and UNFORGETTABLE. This is NOT a
+generic local service site. It must feel like a luxury brand — the
+Rolls-Royce of landscaping companies. Every pixel, every word, and
+every interaction must communicate: premium quality, mastery of craft,
+and unstoppable professionalism.
+SECTION 2 — VISUAL IDENTITY & DESIGN SYSTEM
+Paste this block second to define the look and feel.
+Color Palette
+PRIMARY:    Deep Forest Green    #1A3A1A   (dominant backgrounds, nav)
+SECONDARY:  Rich Emerald          #2D6A2D   (accents, borders, icons)
+ACCENT:     Burnished Gold         #B8860B   (CTAs, hover states, badges)
+LIGHT:      Ivory White            #F9F7F2   (body backgrounds, cards)
+DARK TEXT:  Charcoal               #1C1C1C   (body copy)
+OVERLAY:    Midnight Forest        rgba(15,30,15,0.85) (hero overlay)
+Typography
+DISPLAY (headlines): 'Playfair Display' — elegant serif, regal authority
+SUBHEADINGS:         'Cormorant Garamond' — refined, luxury editorial feel
+BODY COPY:           'Lato' or 'Source Sans Pro' — clean, readable, modern
+ACCENT TEXT:         All-caps letter-spaced labels (tracking: 0.15em)
+Import from Google Fonts:
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display
+  :wght@400;700;900&family=Cormorant+Garamond:wght@300;400;600&family=
+  Lato:wght@300;400;700&display=swap');
+Visual Aesthetic Direction
+Vibe: LUXURY NATURE EDITORIAL — think Architectural Digest meets
+National Geographic meets a high-end construction firm branding.
+Design Rules:
+   Full-viewport hero sections with dramatic nature photography✓
+   Dark header with semi-transparent glass morphism on scroll✓
+   Bold oversized typography with generous negative space✓
+   Gold line dividers and subtle gold leaf/botanical decorative elements✓
+   Smooth fade-in and parallax scroll animations (CSS/JS)✓
+   Card components with deep shadows and hover lift effects✓
+   Asymmetric section layouts — never cookie-cutter centered columns✓
+   NO clip art, NO stock cartoon icons, NO cheap gradients✗
+   NO purple/blue palettes, NO generic Inter/Roboto fonts✗
+   NO crowded layouts — air and elegance at all times✗
+SECTION 3 — SITE ARCHITECTURE & PAGES
+Paste this to define the full page structure.
+Build a multi-page website with the following pages. Each page must be
+fully designed, not a placeholder. Navigation must be sticky/fixed with
+a transparent-to-solid scroll effect.
+NAVIGATION MENU:
+  Home | Services | Gallery | About | Testimonials | Contact
+  + Phone number in top-right corner
+  + 'Get a Free Quote' CTA button (gold background)
+PAGE 1: HOME (index.html)
+  • Full-screen hero: Stunning aerial/ground-level landscape image
+    Overlay text: 'Crafted Landscapes. Towering Standards.'
+    Sub-text: 'Premium tree & landscaping services for discerning clients'
+    Two CTAs: [View Our Work]  [Get a Free Quote]
+  • Intro strip: 3 icon stats ('500+ Projects' / 'Licensed & Insured' / '5-Star 
+Rated')
+  • Services preview: 3 bold cards with hover animation
+  • Featured project: Full-width asymmetric before/after showcase
+  • Brief About teaser with owner photo placeholder + short quote
+  • Testimonials carousel (3 quotes, star ratings)
+  • Final CTA section: Dark green background, gold text, quote button
+PAGE 2: SERVICES (services.html)
+  • Hero with page title overlay on landscape photo
+  • Service cards grid (2-col desktop, 1-col mobile) for each service:
+      1. Tree Trimming & Pruning
+      2. Tree Removal & Stump Grinding
+      3. Landscape Design & Installation
+      4. Lawn Care & Maintenance
+      5. Irrigation Systems
+      6. Emergency Tree Services (24/7 badge)
+  • Each card: icon, service name, 2-sentence description, [Learn More] link
+  • Licensed & Insured trust banner (gold strip)
+PAGE 3: GALLERY (gallery.html)
+  • Masonry or bento-grid photo gallery layout
+  • Filter tabs: All | Tree Work | Landscaping | Lawn Care | Commercial
+  • Lightbox on click for full image view
+  • Use high-quality placeholder images (Unsplash landscape/tree URLs)
+PAGE 4: ABOUT (about.html)
+  • Brand story: 'Founded on a passion for the outdoors and a commitment
+    to excellence...' (write compelling 3-paragraph brand narrative)
+  • Owner/founder profile card with image placeholder
+  • Core values grid: 4 values with icons (Precision, Reliability,
+    Sustainability, Craftsmanship)
+  • Certifications / badges row: ISA Certified, Licensed, Insured, BBB
+PAGE 5: TESTIMONIALS (testimonials.html)
+  • Large quote display hero ('What Our Clients Say')
+  • 6 testimonial cards with: name, location, star rating, 3-4 sentence quote
+  • Google Reviews embed placeholder / star rating badge
+  • CTA: 'Join Our Satisfied Clients — Request a Quote Today'
+PAGE 6: CONTACT (contact.html)
+  • Split layout: left = contact form, right = business info + map
+  • Form fields: Full Name, Email, Phone, Service Needed (dropdown),
+                 Property Type, Message, Preferred Contact Method
+  • Form validation (HTML5 + JS)
+  • Business hours table
+  • Google Maps embed placeholder
+  • Social media links (Instagram, Facebook, LinkedIn)
+SECTION 4 — COMPONENTS & INTERACTIONS
+Paste this to define UI behavior and micro-interactions.
+Build the following interactive components and animations:
+NAVIGATION:
+  • Desktop: horizontal nav, transparent on load → dark green on scroll
+  • Mobile: hamburger menu that slides in from right with staggered links
+  • Active page highlighted with gold underline
+HERO SECTION:
+  • Parallax scroll effect on background image (translateY on scroll)
+  • Headline fades/slides up on page load (0.8s ease-in-out)
+  • Sub-text follows 0.3s after headline
+  • CTA buttons pulse once subtly after 2 seconds
+SERVICE CARDS:
+  • Hover: lift effect (translateY -8px), gold border top appears,
+    shadow deepens, icon color shifts to gold
+  • Smooth 0.3s cubic-bezier transitions on all hover states
+SCROLL ANIMATIONS:
+  • Use IntersectionObserver API to trigger fade-in + slide-up
+  • Apply to: section titles, cards, images, stat numbers
+  • Stagger delay for grid items (0, 0.1s, 0.2s, 0.3s)
+COUNTER ANIMATION:
+  • On homepage stats section: animate numbers counting up
+  • '500+' projects, '15+' years, '100%' satisfaction
+  • Trigger when section enters viewport
+TESTIMONIALS CAROUSEL:
+  • Auto-advance every 5 seconds with fade transition
+  • Manual prev/next arrows and dot indicators
+  • Pause on hover
+GALLERY LIGHTBOX:
+  • Click any image → full-screen overlay with prev/next navigation
+  • Close on ESC key or click outside image
+  • Image counter (e.g., '3 / 12')
+CONTACT FORM:
+  • Real-time validation with inline error messages
+  • Submit button changes to loading spinner on click
+  • Success message displayed after submission
+SECTION 5 — FOOTER & TRUST ELEMENTS
+Paste this to build the footer and credibility layer.
+GLOBAL FOOTER (appears on all pages):
+  Background: Deep Forest Green (#1A3A1A)
+  Text: Ivory White + Gold accents
+  Layout — 4 columns on desktop, stacked on mobile:
+  Col 1: Logo + tagline + social icons (Instagram, Facebook, LinkedIn)
+  Col 2: Quick Links (all 6 nav pages)
+  Col 3: Services list (all 6 services, linked to services.html)
+  Col 4: Contact info (phone, email, address, hours)
+  Bottom bar: '© 2025 Lucas Landscaping Trees Service LLC. All Rights
+  Reserved. | Licensed & Insured | Privacy Policy'
+TRUST BADGES STRIP (above footer on all pages):
+  Dark strip with gold icons and white text showing:
+   5-Star Rated  |   Licensed & Insured  |   ISA Certified★ ✓ ✓
+  |   Free Estimates  |   24/7 Emergency Service✓ ✓
+FLOATING CTA BUTTON:
+  Fixed bottom-right corner on all pages
+  Gold circle with phone icon, tooltip: 'Call Now'
+  On mobile: expands to show phone number on tap
+SECTION 6 — TECHNICAL REQUIREMENTS
+Paste this to enforce code quality and performance standards.
+TECH STACK:
+  • Pure HTML5, CSS3, Vanilla JavaScript (no frameworks required)
+  • OR React if the platform supports it (preferred for interactivity)
+  • CSS Custom Properties (variables) for the entire design system
+  • Flexbox + CSS Grid for all layouts
+RESPONSIVENESS (CRITICAL):
+  • Fully responsive: Desktop (1440px), Laptop (1024px),
+    Tablet (768px), Mobile (375px)
+  • Mobile-first CSS approach
+  • Touch-friendly tap targets (minimum 44px)
+  • No horizontal scroll on any breakpoint
+PERFORMANCE:
+  • Lazy load all images (loading='lazy' attribute)
+  • Minify inline CSS where possible
+  • Use Unsplash placeholder images (nature/landscape/trees) with:
+    https://source.unsplash.com/1600x900/?landscape,trees
+  • WebP format preferred
+ACCESSIBILITY:
+  • Semantic HTML5 elements (header, nav, main, section, footer)
+  • ARIA labels on interactive elements
+  • Alt text on all images
+  • Focus visible states for keyboard navigation
+  • Color contrast ratios meeting WCAG 2.1 AA
+SEO BASICS:
+  • Unique <title> and <meta description> per page
+  • Open Graph tags on homepage
+  • Structured data (LocalBusiness schema) on homepage
+  • H1 → H2 → H3 heading hierarchy on every page
+  • Canonical URLs
+SECTION 7 — COPY & CONTENT DIRECTION
+Paste this to guide the AI's copywriting for all text content.
+Write all website copy in this voice and style:
+BRAND VOICE: Confident. Authoritative. Sophisticated. Warm.
+  Think: A master craftsman who loves what he does and has earned
+  every client's trust through decades of excellence.
+TONE RULES:
+   Speak to the reader like they are a valued, discerning client✓
+   Use powerful action verbs (transform, craft, sculpt, elevate)✓
+   Short punchy headlines + longer supporting sub-copy✓
+   Always lead with the benefit to the client, not the service feature✓
+   No corporate jargon or weak filler phrases✗
+   No 'we are the best' — show it through specifics✗
+HEADLINE EXAMPLES TO USE / INSPIRE:
+  • 'Your Property Deserves More Than Ordinary.'
+  • 'Every Branch Tells a Story. We Make Sure It's Yours.'
+  • 'Where Nature Meets Mastery.'
+  • 'Trusted by Homeowners Who Accept Nothing Less.'
+  • 'Trees Shaped With Purpose. Landscapes Built to Last.'
+TAGLINE (use throughout): 'Precision. Passion. Perfection.'
+HOMEPAGE META:
+  Title: Lucas Landscaping Trees Service LLC | Premium Tree & Landscape
+  Description: Expert tree trimming, removal, and landscape design in
+  [City]. Licensed, insured, and trusted by hundreds of homeowners.
+  Request your free estimate today.
+SECTION 8 — REFINEMENT & ITERATION PROMPTS
+Use these prompts one at a time after the initial build to elevate quality.
+After the first build, use these to refine:
+▸ HERO: The hero section feels generic. Make the headline typography 3x larger, break it 
+across 2 lines with the second line in italic Playfair Display, and add a subtle animated golden 
+underline to the key word.
+▸ CARDS: The service cards look flat. Add a dramatic dark green to transparent gradient 
+overlay on each card's background image, make the card title larger (36px), and ensure the 
+hover state includes a glowing gold border-left (4px solid gold).
+▸ NAV: The navigation needs more luxury feel. Add a thin gold border-bottom line (1px) that 
+animates in on scroll when the nav becomes solid. Increase letter-spacing on all nav links to 
+0.08em.
+▸ ABOUT: Make the About page feel more personal and premium. Add a large decorative quote 
+mark behind the founder quote, use a sepia-toned image treatment, and add a subtle 
+background texture (noise or linen pattern) to the main content area.
+▸ MOBILE: The mobile experience needs work. On mobile: stack the hero CTAs vertically with 
+full width, increase font sizes by 10% across all body copy, and ensure the hamburger menu 
+has a smooth slide-in from right animation.
+▸ FOOTER: The footer feels dark but standard. Add a thin decorative gold botanical leaf divider 
+above the footer, and animate the social media icons with a subtle scale + gold color transition 
+on hover.
+▸ NEW SECTION: Add a 'Why Choose Us' section to the homepage between the services and 
+testimonials. Use an asymmetric 60/40 split layout: left side = bold statistic numbers (animated 
+count-up), right side = large background image with dark overlay. 4 stats: 500+ Projects 
+Completed, 15 Years Experience, 48hr Response Time, 100% Client Satisfaction.
+▸ GALLERY: The gallery grid looks too uniform. Convert it to a true masonry layout with mixed 
+sizes — 2 large feature images (spanning 2 columns) among smaller standard images. Add a 
+gold badge overlay on the first 3 images labeled 'Featured Work'.
+SECTION 9 — FINAL QUALITY CHECKLIST
+Before declaring the site complete, verify every item below:
+□  All 6 pages are built and fully designed (not placeholder)
+□  Navigation works on all pages with correct active states
+□  Site is fully responsive on mobile (375px) — no overflow, no tiny text
+□  Hero parallax and scroll animations are working
+□  Contact form validates and shows success message
+□  Gallery lightbox opens, navigates, and closes correctly
+□  Testimonial carousel auto-advances and has manual controls
+□  Counter animation fires once on scroll into viewport
+□  Floating call button is visible and functional on all pages
+□  Footer appears on all pages with correct links
+□  Trust badges strip appears above footer on all pages
+□  All images use nature/landscape/tree photography (no stock office images)
+□  Gold accent color is used consistently and not overused
+□  Typography: Playfair Display for headlines, Lato for body — everywhere
+□  Page titles and meta descriptions are unique per page
+□  No broken links, no placeholder 'Lorem ipsum' text remaining
+□  Color palette is strictly the defined 5-color system
+□  Hamburger menu works on mobile with smooth animation
+Lucas Landscaping Trees Service LLC  ·  Master Prompt Document  ·  Confidential
+Precision. Passion. Perfection.
